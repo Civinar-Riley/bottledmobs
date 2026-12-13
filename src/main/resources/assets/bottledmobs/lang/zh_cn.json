@@ -172,5 +172,7 @@
     "bottledmobs.configuration.interaction.redstoneRelease": "红石释放",
     "bottledmobs.configuration.interaction.redstoneRelease.tooltip": "红石信号触发时释放罐中生物。",
     "bottledmobs.configuration.interaction.capturePassengerStacks": "连带乘客装罐",
-    "bottledmobs.configuration.interaction.capturePassengerStacks.tooltip": "装罐时连同骑在它身上的生物一起捕获。"
+    "bottledmobs.configuration.interaction.capturePassengerStacks.tooltip": "装罐时连同骑在它身上的生物一起捕获。",
+    "config.jade.plugin_bottledmobs.jar": "瓶中生物展示",
+    "modmenu.nameTranslation.bottledmobs": "瓶中生物"
 }

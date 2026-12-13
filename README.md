@@ -4,7 +4,7 @@
 
 **把生物封进玻璃罐，摆出来，再慢慢折腾。**
 
-Minecraft 1.21.1 · NeoForge 21.1.252 · Java 21
+Minecraft 1.21.1 · NeoForge 21.1.268 · Java 21
 
 [![Build](https://github.com/Civinar-Riley/bottledmobs/actions/workflows/build.yml/badge.svg)](https://github.com/Civinar-Riley/bottledmobs/actions/workflows/build.yml)
 
@@ -93,7 +93,7 @@ G G
 
 ## 安装
 
-- Minecraft **1.21.1** + NeoForge **21.1.252 或更高的 21.1.x 版本**
+- Minecraft **1.21.1** + NeoForge **21.1.268 或更高的 21.1.x 版本**
 - 客户端与服务端都需要安装
 - 从 [Releases](https://github.com/Civinar-Riley/bottledmobs/releases) 下载对应版本的 `bottledmobs-neoforge1.21.1-<版本号>.jar`
 - 把 jar 放进 `mods` 文件夹

@@ -172,5 +172,7 @@
     "bottledmobs.configuration.interaction.redstoneRelease": "Redstone release",
     "bottledmobs.configuration.interaction.redstoneRelease.tooltip": "Release the captured mob when a redstone signal is applied.",
     "bottledmobs.configuration.interaction.capturePassengerStacks": "Capture passenger stacks",
-    "bottledmobs.configuration.interaction.capturePassengerStacks.tooltip": "Capture a mob together with the creatures riding it."
+    "bottledmobs.configuration.interaction.capturePassengerStacks.tooltip": "Capture a mob together with the creatures riding it.",
+    "config.jade.plugin_bottledmobs.jar": "Bottled Mob",
+    "modmenu.nameTranslation.bottledmobs": "Bottled Mobs"
 }
